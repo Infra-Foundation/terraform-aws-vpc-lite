@@ -2,7 +2,7 @@
 
 Single-AZ starter VPC: one public subnet, one private subnet, Internet Gateway, route tables, and one basic security group.
 
-**Not included:** NAT Gateway, Flow Logs, NACLs, multi-AZ, production hardening. See the [repository README](../README.md) for the full product line.
+**Not included:** NAT Gateway, Flow Logs, NACLs, multi-AZ, production hardening. See the [Terraform AWS VPC Lite README](../README.md) for architecture, scope, limitations, and the [VPC Pro private upgrade](https://github.com/Infra-Foundation/terraform-aws-vpc-pro) (access after purchase).
 
 ## Usage
 
