@@ -90,17 +90,6 @@ This is the **paid / full** product line—**multi-AZ**, **NAT gateways**, **VPC
 
 ---
 
-## Upgrade link
-
-Replace with your real checkout when ready:
-
-- **Gumroad:** `https://YOURSTORE.gumroad.com/l/terraform-aws-foundation-premium`
-- **Lemon Squeezy:** `https://YOURSTORE.lemonsqueezy.com/`
-- **Payhip:** `https://payhip.com/YOURPRODUCT`
-- **Website:** `https://yourdomain.com/terraform-aws-foundation`
-
----
-
 ## Why upgrade?
 
 - **Save hours of engineering time** wiring NAT, logs, HA, and security.
