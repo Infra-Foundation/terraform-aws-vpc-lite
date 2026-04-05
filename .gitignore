@@ -1,0 +1,34 @@
+# Terraform — local plugin cache and modules (never commit)
+**/.terraform/
+
+# Terraform — state (never commit)
+*.tfstate
+*.tfstate.*
+
+# Terraform — variable files often contain secrets; keep *.tfvars.example
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Terraform — crash logs
+crash.log
+crash.*.log
+
+# Terraform — local overrides (merge with primary config)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform — CLI config (may contain credentials)
+.terraformrc
+terraform.rc
+.terraform
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*~
